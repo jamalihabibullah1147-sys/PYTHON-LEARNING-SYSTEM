@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Lessons</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f4f7f9;
+        }
+
+        /* Navbar */
+        .navbar{
+            background:#004aad;
+            color:white;
+            padding:15px 30px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .navbar a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            font-weight:bold;
+        }
+
+        h1{
+            text-align:center;
+            color:#004aad;
+            margin:30px 0;
+        }
+
+        /* Grid */
+        .grid{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+            gap:20px;
+            padding:20px 40px;
+        }
+
+        .card{
+            background:white;
+            padding:15px;
+            border-radius:10px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card h3{
+            margin:10px 0;
+            color:#ff6600;
+        }
+
+        video{
+            width:100%;
+            border-radius:8px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h2>Python Lessons</h2>
+    <div>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/notes">Notes</a>
+    </div>
+</div>
+
+<h1>Python Full Course Video Lectures</h1>
+
+<!-- Video Cards -->
+<div class="grid">
+
+    <div class="card">
+        <video controls>
+            <source src="{{ url_for('static', filename='videos/Lecture1.mp4') }}" type="video/mp4">
+        </video>
+        <h3>Lesson 1: Introduction to Python ,Variables and Data Types </h3>
+    </div>
+
+    <div class="card">
+        <video controls>
+            <source src="{{ url_for('static', filename='videos/Lecture2.mp4') }}" type="video/mp4">
+        </video>
+        <h3>Lesson 2: Conditional Statements </h3>
+    </div>
+
+    <div class="card">
+        <video controls>
+            <source src="{{ url_for('static', filename='videos/Lecture3.mp4') }}" type="video/mp4">
+        </video>
+        <h3>Lesson 3: List and Tuples </h3>
+    </div>
+
+    <div class="card">
+        <video controls>
+            <source src="{{ url_for('static', filename='videos/Lecture4.mp4') }}" type="video/mp4">
+        </video>
+        <h3>Lesson 4: Dictionary and set </h3>
+    </div>
+
+    <div class="card">
+        <video controls>
+            <source src="{{ url_for('static', filename='videos/Lecture5.mp4') }}" type="video/mp4">
+        </video>
+        <h3>Lesson 5: Loops </h3>
+    </div>
+
+    <div class="card">
+        <video controls>
+            <source src="{{ url_for('static', filename='videos/Lecture6.mp4') }}" type="video/mp4">
+        </video>
+        <h3>Lesson 6: Functions and Recursion </h3>
+    </div>
+
+    <div class="card">
+        <video controls>
+            <source src="{{ url_for('static', filename='videos/Lecture7.mp4') }}" type="video/mp4">
+        </video>
+        <h3>Lesson 7: File input File output</h3>
+    </div>
+
+    <div class="card">
+        <video controls>
+            <source src="{{ url_for('static', filename='videos/Lecture8.mp4') }}" type="video/mp4">
+        </video>
+        <h3>Lesson 8: OOPS -Object Orinted Programming Part 1</h3>
+    </div>
+
+    <div class="card">
+        <video controls>
+            <source src="{{ url_for('static', filename='videos/Lecture9.mp4') }}" type="video/mp4">
+        </video>
+        <h3>Lesson 9: OOPS -Object Orinted Programming Part 2</h3>
+    </div>
+
+    <div class="card">
+        <video controls>
+            <source src="{{ url_for('static', filename='videos/Lecture10.mp4') }}" type="video/mp4">
+        </video>
+        <h3>Lesson 10: Full Course Revision  </h3>
+    </div>
+
+</div>
+
+</body>
+</html>

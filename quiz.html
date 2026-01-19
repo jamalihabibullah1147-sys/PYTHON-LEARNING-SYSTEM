@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python Quiz - Python Learning System</title>
+
+<style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f7f9; color:#333;}
+    .navbar { background:#004aad; padding:15px 30px; display:flex; justify-content:space-between; align-items:center; color:#fff;}
+    .navbar h1 { margin:0; font-size:24px;}
+    .navbar a { color:#fff; text-decoration:none; margin-left:20px; font-weight:bold;}
+    .container { max-width:900px; margin:auto; padding:40px 20px;}
+    h2 { text-align:center; font-size:36px; margin-bottom:30px; color:#004aad;}
+    .section { background:#fff; padding:20px 25px; border-radius:10px; margin-bottom:20px; box-shadow:0 4px 15px rgba(0,0,0,0.1);}
+    .section h3 { margin-top:0; color:#ff6600;}
+    .question { margin:10px 0;}
+    .question p { margin:5px 0;}
+    .question input[type=radio] { margin-right:10px;}
+    .submit-btn { display:block; width:100%; padding:12px; background:#ffdd00; color:#004aad; font-weight:bold; border:none; border-radius:5px; cursor:pointer; font-size:16px; margin-top:15px;}
+    .result { margin-top:10px; font-weight:bold; color:green; font-size:16px; white-space:pre-line;}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <h1>Python Quiz</h1>
+    <div>
+        <a href="http://127.0.0.1:5000/dashboard">Dashboard</a>
+        <a href="http://127.0.0.1:5000/notes">Back to Notes</a>
+    </div>
+</div>
+
+<div class="container">
+<h2>Python Quiz - 30 Questions</h2>
+
+<!-- SECTION 1 -->
+<div class="section" id="section1">
+<h3>Section 1</h3>
+
+<div class="question">
+<p>1. Python is...</p>
+<input type="radio" name="q1" value="Python is a programming language">Python is a programming language<br>
+<input type="radio" name="q1" value="Python is a snake">Python is a snake<br>
+<input type="radio" name="q1" value="Python is a car">Python is a car
+</div>
+
+<div class="question">
+<p>2. Who created Python?</p>
+<input type="radio" name="q2" value="Guido van Rossum">Guido van Rossum<br>
+<input type="radio" name="q2" value="Linus Torvalds">Linus Torvalds<br>
+<input type="radio" name="q2" value="James Gosling">James Gosling
+</div>
+
+<div class="question">
+<p>3. Python is...</p>
+<input type="radio" name="q3" value="Compiled">Compiled<br>
+<input type="radio" name="q3" value="Interpreted">Interpreted<br>
+<input type="radio" name="q3" value="Both">Both
+</div>
+
+<div class="question">
+<p>4. What is a variable?</p>
+<input type="radio" name="q4" value="Stores data">Stores data<br>
+<input type="radio" name="q4" value="Prints data">Prints data<br>
+<input type="radio" name="q4" value="Deletes data">Deletes data
+</div>
+
+<div class="question">
+<p>5. How to print in Python?</p>
+<input type="radio" name="q5" value="print()">print()<br>
+<input type="radio" name="q5" value="echo()">echo()<br>
+<input type="radio" name="q5" value="printf()">printf()
+</div>
+
+<button class="submit-btn" onclick="checkQuiz('section1')">Submit Section 1</button>
+<div class="result" id="result-section1"></div>
+</div>
+
+<!-- SECTION 2 -->
+<div class="section" id="section2">
+<h3>Section 2</h3>
+
+<div class="question">
+<p>6. What is a list?</p>
+<input type="radio" name="q6" value="Ordered mutable collection">Ordered mutable collection<br>
+<input type="radio" name="q6" value="Unordered collection">Unordered collection<br>
+<input type="radio" name="q6" value="Immutable collection">Immutable collection
+</div>
+
+<div class="question">
+<p>7. What is a tuple?</p>
+<input type="radio" name="q7" value="Immutable ordered collection">Immutable ordered collection<br>
+<input type="radio" name="q7" value="Mutable unordered collection">Mutable unordered collection<br>
+<input type="radio" name="q7" value="Mutable ordered collection">Mutable ordered collection
+</div>
+
+<div class="question">
+<p>8. What is a dictionary?</p>
+<input type="radio" name="q8" value="Key-value collection">Key-value collection<br>
+<input type="radio" name="q8" value="Ordered list">Ordered list<br>
+<input type="radio" name="q8" value="Sequence of numbers">Sequence of numbers
+</div>
+
+<div class="question">
+<p>9. What is a set?</p>
+<input type="radio" name="q9" value="Unique unordered collection">Unique unordered collection<br>
+<input type="radio" name="q9" value="Ordered mutable collection">Ordered mutable collection<br>
+<input type="radio" name="q9" value="String collection">String collection
+</div>
+
+<div class="question">
+<p>10. Comment symbol in Python?</p>
+<input type="radio" name="q10" value="#">#<br>
+<input type="radio" name="q10" value="//">//<br>
+<input type="radio" name="q10" value="/">/
+</div>
+
+<button class="submit-btn" onclick="checkQuiz('section2')">Submit Section 2</button>
+<div class="result" id="result-section2"></div>
+</div>
+
+<!-- SECTION 3 -->
+<div class="section" id="section3">
+<h3>Section 3</h3>
+
+<div class="question">
+<p>11. What is a function?</p>
+<input type="radio" name="q11" value="Reusable block of code">Reusable block of code<br>
+<input type="radio" name="q11" value="Prints data">Prints data<br>
+<input type="radio" name="q11" value="Stores data">Stores data
+</div>
+
+<div class="question">
+<p>12. Loops are used for?</p>
+<input type="radio" name="q12" value="Repeated execution">Repeated execution<br>
+<input type="radio" name="q12" value="Deleting data">Deleting data<br>
+<input type="radio" name="q12" value="Input data">Input data
+</div>
+
+<div class="question">
+<p>13. If, elif, else are?</p>
+<input type="radio" name="q13" value="Conditional statements">Conditional statements<br>
+<input type="radio" name="q13" value="Loops">Loops<br>
+<input type="radio" name="q13" value="Functions">Functions
+</div>
+
+<div class="question">
+<p>14. Indentation in Python is?</p>
+<input type="radio" name="q14" value="Defines code blocks">Defines code blocks<br>
+<input type="radio" name="q14" value="Prints data">Prints data<br>
+<input type="radio" name="q14" value="Stores data">Stores data
+</div>
+
+<div class="question">
+<p>15. How to import a module?</p>
+<input type="radio" name="q15" value="import module_name">import module_name<br>
+<input type="radio" name="q15" value="module import">module import<br>
+<input type="radio" name="q15" value="include module_name">include module_name
+</div>
+
+<button class="submit-btn" onclick="checkQuiz('section3')">Submit Section 3</button>
+<div class="result" id="result-section3"></div>
+</div>
+
+<!-- SECTION 4 -->
+<div class="section" id="section4">
+<h3>Section 4</h3>
+
+<div class="question">
+<p>16. What is a package?</p>
+<input type="radio" name="q16" value="Directory with _init_.py">Directory with __init__.py<br>
+<input type="radio" name="q16" value="Single file">Single file<br>
+<input type="radio" name="q16" value="Function">Function
+</div>
+
+<div class="question">
+<p>17. Difference Python 2 vs 3?</p>
+<input type="radio" name="q17" value="Python 3 uses Unicode by default">Python 3 uses Unicode by default<br>
+<input type="radio" name="q17" value="Python 2 uses Unicode">Python 2 uses Unicode<br>
+<input type="radio" name="q17" value="No difference">No difference
+</div>
+
+<div class="question">
+<p>18. Purpose of print()?</p>
+<input type="radio" name="q18" value="Display output">Display output<br>
+<input type="radio" name="q18" value="Input data">Input data<br>
+<input type="radio" name="q18" value="Delete data">Delete data
+</div>
+
+<div class="question">
+<p>19. List vs Tuple?</p>
+<input type="radio" name="q19" value="List mutable, tuple immutable">List mutable, tuple immutable<br>
+<input type="radio" name="q19" value="List immutable, tuple mutable">List immutable, tuple mutable<br>
+<input type="radio" name="q19" value="Both mutable">Both mutable
+</div>
+
+<div class="question">
+<p>20. type() function?</p>
+<input type="radio" name="q20" value="Returns data type">Returns data type<br>
+<input type="radio" name="q20" value="Prints value">Prints value<br>
+<input type="radio" name="q20" value="Deletes variable">Deletes variable
+</div>
+
+<button class="submit-btn" onclick="checkQuiz('section4')">Submit Section 4</button>
+<div class="result" id="result-section4"></div>
+</div>
+
+<!-- SECTION 5 -->
+<div class="section" id="section5">
+<h3>Section 5</h3>
+
+<div class="question">
+<p>21. Boolean values are?</p>
+<input type="radio" name="q21" value="True or False">True or False<br>
+<input type="radio" name="q21" value="Numbers">Numbers<br>
+<input type="radio" name="q21" value="Strings">Strings
+</div>
+
+<div class="question">
+<p>22. == vs = ?</p>
+<input type="radio" name="q22" value="== is comparison, = is assignment">== is comparison, = is assignment<br>
+<input type="radio" name="q22" value="Both assignment">Both assignment<br>
+<input type="radio" name="q22" value="No difference">No difference
+</div>
+
+<div class="question">
+<p>23. What is a string?</p>
+<input type="radio" name="q23" value="Sequence of characters">Sequence of characters<br>
+<input type="radio" name="q23" value="Numbers">Numbers<br>
+<input type="radio" name="q23" value="Boolean">Boolean
+</div>
+
+<div class="question">
+<p>24. Slicing is?</p>
+<input type="radio" name="q24" value="Access part of sequence">Access part of sequence<br>
+<input type="radio" name="q24" value="Loops">Loops<br>
+<input type="radio" name="q24" value="Conditional">Conditional
+</div>
+
+<div class="question">
+<p>25. How to take input?</p>
+<input type="radio" name="q25" value="input()">input()<br>
+<input type="radio" name="q25" value="scanf()">scanf()<br>
+<input type="radio" name="q25" value="cin">cin
+</div>
+
+<button class="submit-btn" onclick="checkQuiz('section5')">Submit Section 5</button>
+<div class="result" id="result-section5"></div>
+</div>
+
+<!-- SECTION 6 -->
+<div class="section" id="section6">
+<h3>Section 6</h3>
+
+<div class="question">
+<p>26. What is an exception?</p>
+<input type="radio" name="q26" value="Error during execution">Error during execution<br>
+<input type="radio" name="q26" value="Variable">Variable<br>
+<input type="radio" name="q26" value="Function">Function
+</div>
+
+<div class="question">
+<p>27. try-except is used for?</p>
+<input type="radio" name="q27" value="Handle exceptions">Handle exceptions<br>
+<input type="radio" name="q27" value="Loops">Loops<br>
+<input type="radio" name="q27" value="Conditional">Conditional
+</div>
+
+<div class="question">
+<p>28. pass statement?</p>
+<input type="radio" name="q28" value="Does nothing">Does nothing<br>
+<input type="radio" name="q28" value="Deletes data">Deletes data<br>
+<input type="radio" name="q28" value="Prints data">Prints data
+</div>
+
+<div class="question">
+<p>29. Lambda function?</p>
+<input type="radio" name="q29" value="Anonymous function">Anonymous function<br>
+<input type="radio" name="q29" value="Regular function">Regular function<br>
+<input type="radio" name="q29" value="Loop">Loop
+</div>
+
+<div class="question">
+<p>30. Docstring?</p>
+<input type="radio" name="q30" value="Documentation string">Documentation string<br>
+<input type="radio" name="q30" value="Loop">Loop<br>
+<input type="radio" name="q30" value="Variable">Variable
+</div>
+
+<button class="submit-btn" onclick="checkQuiz('section6')">Submit Section 6</button>
+<div class="result" id="result-section6"></div>
+</div>
+
+</div>
+
+<script>
+const answers = {
+q1:"Python is a programming language", q2:"Guido van Rossum", q3:"Interpreted", q4:"Stores data", q5:"print()",
+q6:"Ordered mutable collection", q7:"Immutable ordered collection", q8:"Key-value collection", q9:"Unique unordered collection", q10:"#",
+q11:"Reusable block of code", q12:"Repeated execution", q13:"Conditional statements", q14:"Defines code blocks", q15:"import module_name",
+q16:"Directory with _init_.py", q17:"Python 3 uses Unicode by default", q18:"Display output", q19:"List mutable, tuple immutable", q20:"Returns data type",
+q21:"True or False", q22:"== is comparison, = is assignment", q23:"Sequence of characters", q24:"Access part of sequence", q25:"input()",
+q26:"Error during execution", q27:"Handle exceptions", q28:"Does nothing", q29:"Anonymous function", q30:"Documentation string"
+};
+
+function checkQuiz(sectionId){
+    const section = document.getElementById(sectionId);
+    const resultDiv = document.getElementById("result-" + sectionId);
+    let score = 0;
+    let wrong = [];
+
+    const questions = section.querySelectorAll(".question");
+
+    questions.forEach(q => {
+        const name = q.querySelector("input[type=radio]").name;
+        const selected = q.querySelector("input[type=radio]:checked");
+
+        if (selected && answers[name] === selected.value) {
+            score++;
+        } else {
+            wrong.push(`Question ${name.replace("q","")} – Correct Answer: ${answers[name]}`);
+        }
+    });
+
+    let text = `Your Score: ${score} / ${questions.length}`;
+    if (wrong.length > 0) {
+        text += `\nWrong Answers:\n` + wrong.join("\n");
+    }
+
+    resultDiv.textContent = text;
+}
+</script>
+
+</body>
+</html>

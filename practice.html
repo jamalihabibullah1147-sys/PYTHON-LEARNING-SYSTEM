@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Practice</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* =========================
+           GLOBAL STYLES
+        ========================= */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f9;
+            color: #333;
+        }
+
+        /* =========================
+           NAVBAR (SAME STYLE)
+        ========================= */
+        .navbar {
+            background-color: #0b5ed7; /* best blue */
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar h2 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        /* =========================
+           PAGE HEADING
+        ========================= */
+        .page-title {
+            text-align: center;
+            margin: 40px 20px 20px;
+            color: #0b5ed7;
+            font-size: 36px;
+        }
+
+        /* =========================
+           PRACTICE SECTIONS
+        ========================= */
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .practice-card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .practice-card h3 {
+            color: #0b5ed7;
+            margin-bottom: 15px;
+        }
+
+        .practice-card p {
+            margin: 8px 0;
+            font-size: 16px;
+        }
+
+        /* =========================
+           PRACTICE CHECKBOX
+        ========================= */
+        .practice-check {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .practice-check label {
+            margin-right: 20px;
+            cursor: pointer;
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+        @media (max-width: 600px) {
+            .page-title {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- =========================
+     NAVBAR
+========================= -->
+<div class="navbar">
+    <h2>Python Practice</h2>
+    <div>
+        <a href="http://127.0.0.1:5000/dashboard">Dashboard</a>
+        <a href="http://127.0.0.1:5000/notes">Back to Notes</a>
+    </div>
+</div>
+
+<!-- =========================
+     PAGE TITLE
+========================= -->
+<h1 class="page-title">Practice What You Learned Today</h1>
+
+<!-- =========================
+     PRACTICE CONTENT
+========================= -->
+<div class="container">
+
+    <!-- SECTION 1 -->
+    <div class="practice-card">
+        <h3>Section 1: Basic Printing</h3>
+        <p>1. Print the name <b>Habibullah Jamali</b></p>
+        <p>2. Print a welcome message</p>
+        <p>3. Print your age</p>
+        <div class="practice-check">
+            Have you practiced this section?
+            <label><input type="radio" name="sec1"> Yes</label>
+            <label><input type="radio" name="sec1"> No</label>
+        </div>
+    </div>
+
+    <!-- SECTION 2 -->
+    <div class="practice-card">
+        <h3>Section 2: Variables</h3>
+        <p>1. Create a variable for your name</p>
+        <p>2. Create two number variables</p>
+        <p>3. Print all variables</p>
+
+        <div class="practice-check">
+            Have you practiced this section?
+            <label><input type="radio" name="sec2"> Yes</label>
+            <label><input type="radio" name="sec2"> No</label>
+        </div>
+    </div>
+
+    <!-- SECTION 3 -->
+    <div class="practice-card">
+        <h3>Section 3: Addition</h3>
+        <p>1. Add two numbers</p>
+        <p>2. Store result in a variable</p>
+        <p>3. Print the result</p>
+        
+        <div class="practice-check">
+            Have you practiced this section?
+            <label><input type="radio" name="sec3"> Yes</label>
+            <label><input type="radio" name="sec3"> No</label>
+        </div>
+    </div>
+
+    <!-- SECTION 4 -->
+    <div class="practice-card">
+        <h3>Section 4: Introduction Program</h3>
+        <p>1. Print your name</p>
+        <p>2. Print your class</p>
+        <p>3. Print your goal</p>
+
+        <div class="practice-check">
+            Have you practiced this section?
+            <label><input type="radio" name="sec4"> Yes</label>
+            <label><input type="radio" name="sec4"> No</label>
+        </div>
+    </div>
+
+    <!-- SECTION 5 -->
+    <div class="practice-card">
+        <h3>Section 5: Input</h3>
+        <p>1. Take input from user</p>
+        <p>2. Store input in variable</p>
+        <p>3. Print the input</p>
+
+        <div class="practice-check">
+            Have you practiced this section?
+            <label><input type="radio" name="sec5"> Yes</label>
+            <label><input type="radio" name="sec5"> No</label>
+        </div>
+    </div>
+
+    <!-- SECTION 6 -->
+    <div class="practice-card">
+        <h3>Section 6: Simple Logic</h3>
+        <p>1. Check if number is greater than 10</p>
+        <p>2. Print result</p>
+        <p>3. Use if condition</p>
+        <p>4. Create a basic calculator using if condition</p>
+
+        <div class="practice-check">
+            Have you practiced this section?
+            <label><input type="radio" name="sec6"> Yes</label>
+            <label><input type="radio" name="sec6"> No</label>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    /* =========================
+       PRACTICE JS (Optional)
+    ========================= */
+    // Currently only for user self-tracking
+    // No marks, no submission, no backend
+</script>
+
+</body>
+</html>

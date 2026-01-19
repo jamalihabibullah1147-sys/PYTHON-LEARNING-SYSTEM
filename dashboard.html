@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Learning System - Dashboard</title>
+    <style>
+        /* =========================
+        Internal CSS for dashboard
+        ========================= */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f9;
+            color: #333;
+        }
+
+        .navbar {
+            background-color: #004aad;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #fff;
+        }
+
+        .navbar h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .navbar a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .container {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .container h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .container p {
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 0 50px;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+            color: #004aad;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 600px){
+            .grid{
+                padding: 0 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <h1> 🐍 Dashboard - Python Learning  💻</h1>
+        <div>
+            <a href="http://127.0.0.1:5000/">Home</a>
+            <a href="/logout">Logout</a>
+        </div>
+    </div>
+
+    <!-- Dashboard Container -->
+    <div class="container">
+        <h2>Welcome to Your Python Learning Dashboard</h2>
+        <p>Access your lessons, notes, practice exercises, quizzes, AI mentor, and Python compiler below.</p>
+
+        <!-- Grid of buttons/cards -->
+        <div class="grid" style="margin-left: 18mm;">
+            <div class="card" onclick="location.href='/lessons'" style="margin-left: 15px; padding-left: 10px;"> Lessons </div>
+            <div class="card" onclick="location.href='/notes'" style="margin-left: 15px;">Notes</div>
+            <div class="card" onclick="location.href='/practice'" style="margin-left: 15px;">Practice</div>
+            <div class="card" onclick="location.href='/quiz'" style="margin-left:15px ;"> Quiz </div>
+            &ensp;<div class="card" onclick="location.href='/ai'"style="margin-left: 15px;">AI Mentor</div>
+            <div class="card" onclick="openCompiler()" style="margin-left: 14px;">Open Python IDE</div>
+        </div>
+    </div>
+
+    <script>
+        /* =========================
+        Internal JS for dashboard
+        ========================= */
+        function openCompiler() {
+            // Update the path to match the location of your batch file
+            window.location.href = "/compiler";
+        }
+    </script>
+</body>
+</html>
